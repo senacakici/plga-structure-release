@@ -1,0 +1,25 @@
+variable,target,n_pairs,n_studies,studies_slower_with_higher_value,studies_faster_with_higher_value,studies_tied,sign_test_p,median_change_in_target,pair_set
+polymer MW,F_day1,75,14,8,5,1,0.5810546875,-0.025780970968980813,strict
+polymer MW,F_day7,75,14,12,1,1,0.00341796875,-0.11795761782974112,strict
+polymer MW,log10_t50_day,75,14,10,2,2,0.03857421875,0.2562566561961315,strict
+LA:GA ratio,F_day1,1,1,0,1,0,1.0,0.03229788618255837,strict
+LA:GA ratio,F_day7,1,1,0,1,0,1.0,0.07357819792692039,strict
+LA:GA ratio,log10_t50_day,1,1,0,1,0,1.0,-0.19160268309381268,strict
+drug:polymer ratio,F_day1,307,26,8,17,1,0.10775214433670044,0.002551680958287058,strict
+drug:polymer ratio,F_day7,297,25,10,14,1,0.5412561893463135,-0.007310490678827122,strict
+drug:polymer ratio,log10_t50_day,307,26,10,16,0,0.32693958282470703,0.018458677161565573,strict
+particle size,F_day1,276,27,17,6,4,0.03468966484069824,-0.013980942184227779,strict
+particle size,F_day7,274,26,18,6,2,0.022655844688415527,-0.0362362754094805,strict
+particle size,log10_t50_day,276,27,17,8,2,0.10775214433670044,0.04094834481248011,strict
+polymer MW,F_day1,27,7,4,3,0,1.0,-0.029929545356704806,"strict, size and loading within 20 %"
+polymer MW,F_day7,27,7,6,1,0,0.125,-0.14813569449518826,"strict, size and loading within 20 %"
+polymer MW,log10_t50_day,27,7,6,1,0,0.125,0.3116295115153501,"strict, size and loading within 20 %"
+drug:polymer ratio,F_day1,169,22,6,16,0,0.052478790283203125,0.006084226012329373,"strict, size and loading within 20 %"
+drug:polymer ratio,F_day7,169,22,8,13,1,0.38331031799316406,0.009836750363689216,"strict, size and loading within 20 %"
+drug:polymer ratio,log10_t50_day,169,22,8,13,1,0.38331031799316406,-0.008046800755933226,"strict, size and loading within 20 %"
+particle size,F_day1,172,23,13,6,4,0.1670684814453125,-0.012867082758811954,"strict, size and loading within 20 %"
+particle size,F_day7,170,22,13,6,3,0.1670684814453125,-0.037464722124809044,"strict, size and loading within 20 %"
+particle size,log10_t50_day,172,23,14,6,3,0.11531829833984375,0.04383093498035229,"strict, size and loading within 20 %"
+LA:GA ratio (MW may differ),F_day1,13,5,0,4,1,0.125,0.014075402642097112,LA:GA with MW free (confounded)
+LA:GA ratio (MW may differ),F_day7,10,5,3,2,0,1.0,-0.11574434167806423,LA:GA with MW free (confounded)
+LA:GA ratio (MW may differ),log10_t50_day,13,5,3,1,1,0.625,0.13219213580331712,LA:GA with MW free (confounded)

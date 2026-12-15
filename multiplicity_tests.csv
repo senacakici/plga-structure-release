@@ -1,0 +1,43 @@
+family,test,effect,n,p,p_holm,q_bh,z_vs_null,p_normal_approx,p_normal_approx_holm
+"A. matched pairs, strict (sign test)",polymer MW vs release at day 1,8 slower / 5 faster / 1 tied studies,14,0.5810546875,1.0,0.5810546875,,,
+"A. matched pairs, strict (sign test)",polymer MW vs release at day 7,12 slower / 1 faster / 1 tied studies,14,0.00341796875,0.03076171875,0.03076171875,,,
+"A. matched pairs, strict (sign test)",polymer MW vs log10 t50,10 slower / 2 faster / 2 tied studies,14,0.03857421875,0.24282765388488742,0.0867919921875,,,
+"A. matched pairs, strict (sign test)",drug:polymer ratio vs release at day 1,8 slower / 17 faster / 1 tied studies,26,0.1077521443367004,0.538760721683502,0.1616282165050506,,,
+"A. matched pairs, strict (sign test)",drug:polymer ratio vs release at day 7,10 slower / 14 faster / 1 tied studies,25,0.5412561893463135,1.0,0.5810546875,,,
+"A. matched pairs, strict (sign test)",drug:polymer ratio vs log10 t50,10 slower / 16 faster / 0 tied studies,26,0.326939582824707,0.9808187484741209,0.4203508922031947,,,
+"A. matched pairs, strict (sign test)",particle size vs release at day 1,17 slower / 6 faster / 4 tied studies,27,0.0346896648406982,0.24282765388488742,0.0867919921875,,,
+"A. matched pairs, strict (sign test)",particle size vs release at day 7,18 slower / 6 faster / 2 tied studies,26,0.0226558446884155,0.181246757507324,0.0867919921875,,,
+"A. matched pairs, strict (sign test)",particle size vs log10 t50,17 slower / 8 faster / 2 tied studies,27,0.1077521443367004,0.538760721683502,0.1616282165050506,,,
+"E. matched pairs, tight subset (sensitivity)",polymer MW vs release at day 1,4 slower / 3 faster / 0 tied studies,7,1.0,1.0,1.0,,,
+"E. matched pairs, tight subset (sensitivity)",polymer MW vs release at day 7,6 slower / 1 faster / 0 tied studies,7,0.125,0.9225463867187496,0.25060272216796875,,,
+"E. matched pairs, tight subset (sensitivity)",polymer MW vs log10 t50,6 slower / 1 faster / 0 tied studies,7,0.125,0.9225463867187496,0.25060272216796875,,,
+"E. matched pairs, tight subset (sensitivity)",drug:polymer ratio vs release at day 1,6 slower / 16 faster / 0 tied studies,22,0.0524787902832031,0.4723091125488279,0.25060272216796875,,,
+"E. matched pairs, tight subset (sensitivity)",drug:polymer ratio vs release at day 7,8 slower / 13 faster / 1 tied studies,22,0.383310317993164,1.0,0.4312241077423095,,,
+"E. matched pairs, tight subset (sensitivity)",drug:polymer ratio vs log10 t50,8 slower / 13 faster / 1 tied studies,22,0.383310317993164,1.0,0.4312241077423095,,,
+"E. matched pairs, tight subset (sensitivity)",particle size vs release at day 1,13 slower / 6 faster / 4 tied studies,23,0.1670684814453125,0.9225463867187496,0.25060272216796875,,,
+"E. matched pairs, tight subset (sensitivity)",particle size vs release at day 7,13 slower / 6 faster / 3 tied studies,22,0.1670684814453125,0.9225463867187496,0.25060272216796875,,,
+"E. matched pairs, tight subset (sensitivity)",particle size vs log10 t50,14 slower / 6 faster / 3 tied studies,23,0.1153182983398437,0.9225463867187496,0.25060272216796875,,,
+B. within-study slopes (bootstrap over studies),polymer MW vs release at day 1,"within slope -0.042 [-0.141, +0.065]",19,0.4437781109445277,1.0,0.4747626186906546,,,
+B. within-study slopes (bootstrap over studies),polymer MW vs release at day 7,"within slope -0.336 [-0.613, -0.044]",19,0.0149925037481259,0.1799100449775108,0.056221889055472124,,,
+B. within-study slopes (bootstrap over studies),polymer MW vs log10 t50,"within slope +0.442 [+0.145, +0.773]",19,0.0049975012493753,0.0699650174912542,0.03748125937031475,,,
+B. within-study slopes (bootstrap over studies),particle size vs release at day 1,"within slope -0.092 [-0.182, +0.033]",55,0.1219390304847576,1.0,0.22488755622188902,,,
+B. within-study slopes (bootstrap over studies),particle size vs release at day 7,"within slope -0.175 [-0.286, -0.040]",53,0.0129935032483758,0.1689155422288854,0.056221889055472124,,,
+B. within-study slopes (bootstrap over studies),particle size vs log10 t50,"within slope +0.239 [-0.116, +0.526]",55,0.1569215392303848,1.0,0.22488755622188902,,,
+B. within-study slopes (bootstrap over studies),LA:GA ratio vs release at day 1,"within slope +0.010 [+0.001, +0.033]",5,0.000999500249875,0.014992503748125,0.014992503748125,,,
+B. within-study slopes (bootstrap over studies),LA:GA ratio vs release at day 7,"within slope -0.033 [-0.109, +0.010]",5,0.1539230384807596,1.0,0.22488755622188902,,,
+B. within-study slopes (bootstrap over studies),LA:GA ratio vs log10 t50,"within slope +0.054 [+0.007, +0.181]",5,0.0209895052473763,0.23088455772113928,0.06296851574212889,,,
+B. within-study slopes (bootstrap over studies),drug:polymer ratio vs release at day 1,"within slope +0.099 [-0.026, +0.189]",28,0.1159420289855072,1.0,0.22488755622188902,,,
+B. within-study slopes (bootstrap over studies),drug:polymer ratio vs release at day 7,"within slope +0.100 [-0.099, +0.219]",27,0.2878560719640179,1.0,0.3598200899550224,,,
+B. within-study slopes (bootstrap over studies),drug:polymer ratio vs log10 t50,"within slope -0.113 [-0.332, +0.203]",28,0.4747626186906546,1.0,0.4747626186906546,,,
+B. within-study slopes (bootstrap over studies),drug loading (measured) vs release at day 1,"within slope +0.004 [-0.000, +0.007]",57,0.0839580209895052,0.839580209895052,0.20989505247376297,,,
+B. within-study slopes (bootstrap over studies),drug loading (measured) vs release at day 7,"within slope +0.003 [-0.003, +0.007]",56,0.3408295852073963,1.0,0.3932649060085342,,,
+B. within-study slopes (bootstrap over studies),drug loading (measured) vs log10 t50,"within slope -0.008 [-0.016, +0.004]",57,0.1649175412293853,1.0,0.22488755622188902,,,
+C. within-study ranking (permutation),"ridge pair ordering, release at day 1",63.2 % correct vs null 95th pct 54.8 %,100,0.0099009900990099,0.029702970297029698,0.014851485148514849,,,
+C. within-study ranking (permutation),"ridge pair ordering, release at day 7",62.6 % correct vs null 95th pct 54.8 %,100,0.0099009900990099,0.029702970297029698,0.014851485148514849,,,
+C. within-study ranking (permutation),"ridge pair ordering, log10 t50",56.6 % correct vs null 95th pct 55.1 %,100,0.0198019801980198,0.029702970297029698,0.0198019801980198,,,
+D. cross-study R2 vs shuffled target (permutation),"ridge, release at day 1",R2 -0.009 vs null max +0.021,100,0.396039603960396,0.396039603960396,0.396039603960396,0.3407555875035453,0.36664379375866696,0.36664379375866696
+D. cross-study R2 vs shuffled target (permutation),"random forest, release at day 1",R2 +0.102 vs null max -0.001,100,0.0099009900990099,0.059405940594059396,0.014851485148514849,4.900662573121402,4.775699072803064e-07,2.8654194436818383e-06
+D. cross-study R2 vs shuffled target (permutation),"ridge, release at day 7",R2 +0.039 vs null max +0.002,100,0.0099009900990099,0.059405940594059396,0.014851485148514849,2.8331343521339933,0.0023047004143321344,0.004609400828664269
+D. cross-study R2 vs shuffled target (permutation),"random forest, release at day 7",R2 +0.075 vs null max +0.016,100,0.0099009900990099,0.059405940594059396,0.014851485148514849,3.995088934687894,3.2334986196860414e-05,0.00016167493098430207
+D. cross-study R2 vs shuffled target (permutation),"ridge, log10 t50",R2 +0.021 vs null max +0.024,100,0.0198019801980198,0.059405940594059396,0.02376237623762376,2.9752409673014806,0.0014637924058616954,0.004391377217585086
+D. cross-study R2 vs shuffled target (permutation),"random forest, log10 t50",R2 +0.066 vs null max +0.010,100,0.0099009900990099,0.059405940594059396,0.014851485148514849,3.6659479757542983,0.00012321201127885303,0.0004928480451154121

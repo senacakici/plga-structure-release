@@ -1,0 +1,16 @@
+,value
+curves,321.0
+"points per curve, median",13.0
+"points per curve, min",5.0
+"points per curve, max",48.0
+"last sampling day, median",28.0270970883519
+"last sampling day, min",3.00297619047619
+"last sampling day, max",237.732283464566
+curves ending between day 14 and 56,231.0
+curves with any decrease,112.0
+curves with a decrease > 0.05,7.0
+curves with release > 1,52.0
+curves with maximum > 1.05,6.0
+largest release value,1.08161434977578
+curves with duplicated time stamps,4.0
+SMILES parsed by RDKit,321.0

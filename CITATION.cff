@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below, together with the dataset of Bao et al. (2025)."
+title: "Structure–Release Relationships and Machine Learning Limitations in Biodegradable PLGA Microparticles"
+authors:
+  - family-names: "Çakıcı"
+    given-names: "Sena"
+date-released: 2026-12-15
+version: "1.0.0"
+license: MIT
+repository-code: "[GitHub repository URL]"
+keywords:
+  - PLGA
+  - controlled release
+  - microparticles
+  - machine learning
+  - structure-release relationships
+  - grouped cross-validation
+references:
+  - type: article
+    title: "A dataset on formulation parameters and characteristics of drug-loaded PLGA microparticles"
+    authors:
+      - family-names: "Bao"
+        given-names: "Zeqing"
+      - family-names: "Kim"
+        given-names: "Jongwhi"
+      - family-names: "Kwok"
+        given-names: "Candice"
+      - family-names: "Le Devedec"
+        given-names: "Frantz"
+      - family-names: "Allen"
+        given-names: "Christine"
+    journal: "Scientific Data"
+    volume: 12
+    start: 364
+    year: 2025
+    doi: "10.1038/s41597-025-04621-9"

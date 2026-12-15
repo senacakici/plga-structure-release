@@ -1,0 +1,6 @@
+fid_a,fid_b,drug,DOI_a,DOI_b,features_equal,curve_rms,common_points,curve_equal
+185,205,camptothecin,10.1016/j.ijpharm.2012.02.012,10.1248/cpb.58.1142,False,0.013032757216722963,7,True
+48,61,cannabidiol,10.1016/j.ejpb.2020.07.008,10.1016/j.ijpharm.2019.118916,False,0.007873883355991918,11,True
+12,184,dexamethasone,10.1016/j.ejpb.2023.08.006,10.1016/j.ijpharm.2012.04.053,True,0.6549516889942583,11,False
+153,195,dexamethasone,10.1016/j.actbio.2014.06.038,10.1016/j.ijpharm.2010.11.022,False,0.018340600140294042,6,True
+133,143,risperidone,10.3109/03639045.2016.1143952,10.1007/s11095-015-1731-1,True,0.005963780544583306,11,True

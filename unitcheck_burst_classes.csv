@@ -1,0 +1,3 @@
+burst definition,high (>= 0.20),low
+release at 24 h (day 1),135,186
+value at t = 24 in file units (day 24),316,5

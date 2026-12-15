@@ -1,0 +1,4 @@
+quantity,n,mean,sd,n_ge_0.20,pct_ge_0.20
+release at 24 h (day 1),321,0.218,0.196,135,42.056
+"release at day 24, curves reaching day 24",191,0.748,0.214,186,97.382
+"release at day 24, last value held for shorter curves",321,0.811,0.197,316,98.442
