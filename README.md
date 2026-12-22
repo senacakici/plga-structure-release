@@ -1,7 +1,6 @@
 # What controls drug release from PLGA microparticles, and can machine learning predict it?
 
-**Sena Çakıcı** · December 2026 · Computational project prepared for the AGRIPOLYS doctoral position at KTH (Prof. Eva Malmström)
-
+**Sena Çakıcı** · 
 ## In brief
 
 Some medicines are packed inside tiny biodegradable plastic beads that release the drug slowly over days or weeks.
