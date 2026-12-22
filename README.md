@@ -50,7 +50,7 @@ experiments that are already published. This project tests how far that idea wor
 
 ## Results
 
-![Summary of the two main results](figures/fig_summary.png)
+![Summary of the two main results](fig_summary.png)
 
 *Left: how much of the variation in release one model (a random forest using all properties) explains; 0 means no
 better than guessing the average and 1 means perfect. Light bars: publications mixed between training and testing.
