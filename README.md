@@ -112,21 +112,7 @@ the link to AGRIPOLYS. The results suggest how to build data that a model can le
 - record all test conditions and units, and measure often during the first day;
 - always test models on batches or laboratories they have not seen.
 
-## Read more
 
-- [One-page summary](reports/research_summary.pdf)
-- [Technical report](reports/technical_report.pdf), with methods and statistics
-- [Notebook](notebooks/plga_structure_release.ipynb), with code and results together
-- [Detailed notes](docs/): literature, data, methods and full results
-
----
-
-## For technical readers
-
-<details>
-<summary><b>Run the analysis again</b></summary>
-
-The analysis was checked with Python 3.13 and the package versions in `requirements.txt`.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
